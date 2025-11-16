@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Pro | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">English <span>Pro</span></div>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="lessons.html">Lessons</a></li>
+                <li><a href="register.html" target="_blank">Register</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Learn English Easily with <span>English Pro</span></h1>
+            <p>Improve your grammar, vocabulary, and speaking skills with fun lessons.</p>
+            <a href="lessons.html" class="btn">Start Learning</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>Why Choose English Pro?</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>📘 Easy Lessons</h3>
+                <p>Learn step-by-step with simple, easy-to-understand lessons.</p>
+            </div>
+            <div class="feature">
+                <h3>🎧 Listening Practice</h3>
+                <p>Listen and repeat to improve pronunciation and comprehension.</p>
+            </div>
+            <div class="feature">
+                <h3>💬 Speaking Skills</h3>
+                <p>Practice real-life English conversations every day.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 English Pro. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Mobil menyu
+        const toggle = document.getElementById('menu-toggle');
+        const nav = document.getElementById('nav-menu');
+        toggle.onclick = () => nav.classList.toggle('open');
+    </script>
+</body>
+</html>

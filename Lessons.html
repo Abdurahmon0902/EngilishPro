@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Pro | Lessons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">English <span>Pro</span></div>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lessons.html" class="active">Lessons</a></li>
+                <li><a href="register.html" target="_blank">Register</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+    </header>
+
+    <section class="lessons">
+        <h2>English Lessons</h2>
+        <p class="desc">Select a topic to start learning English today!</p>
+
+        <div class="lesson-grid">
+            <div class="lesson-card">
+                <h3>Grammar Basics</h3>
+                <p>Understand the key grammar rules that form the base of English.</p>
+                <a href="./register.html" class="btn">Start</a>
+            </div>
+            <div class="lesson-card">
+                <h3>Vocabulary Builder</h3>
+                <p>Learn new words and phrases for daily conversation.</p>
+                <a href="./register.html" class="btn">Start</a>
+            </div>
+            <div class="lesson-card">
+                <h3>Speaking Practice</h3>
+                <p>Improve your fluency with interactive speaking tasks.</p>
+                <a href="./register.html" class="btn">Start</a>
+            </div>
+            <div class="lesson-card">
+                <h3>Listening Skills</h3>
+                <p>Listen to native English speakers and improve your ear.</p>
+                <a href="./register.html" class="btn">Start</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const toggle = document.getElementById('menu-toggle');
+        const nav = document.getElementById('nav-menu');
+        toggle.onclick = () => nav.classList.toggle('open');
+    </script>
+</body>
+</html>
